@@ -56,4 +56,4 @@ export WALTRACK_API_KEY="your-api-key"   # https://www.waltrack.dev/signup
 | Node.js | [`nodejs/delete_product.mjs`](nodejs/delete_product.mjs) |
 | Node.js | [`nodejs/account.mjs`](nodejs/account.mjs) |
 
-Questions? Read the [API reference](https://www.waltrack.dev/docs).
+Questions? Read the [API reference](https://www.waltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=walmart-price-tracker-api).
